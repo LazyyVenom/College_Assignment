@@ -5,5 +5,7 @@ output/
 input/*.mp4
 input/*.avi
 input/*.mov
+input/*.MOV
+input/*.mkv
 .claude/
 uv.lock
